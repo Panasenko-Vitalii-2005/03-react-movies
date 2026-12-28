@@ -6,7 +6,7 @@ Part of the GoIT Full-Stack Developer course.
 
 ## Demo
 
-The [original Vercel URL](https://03-react-movies-omega-roan.vercel.app) currently returns a deployment-not-found error. A new deployment is required.
+[Open the live demo on Vercel](https://03-react-movies-ivory-five.vercel.app).
 
 ## Tech stack
 
